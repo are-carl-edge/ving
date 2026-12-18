@@ -1,5 +1,13 @@
 # Ving
 
+```
+https://github.com/codespaces/templates 
+https://github.com/are-carl-edge/ving
+ving
+for us they ar Bright Angel to Charlie's Angles as Angels which grow darker by degree towards singlarity, we discuss ffmpeg textniques that pair well with browser dev tools settings while watching YouTube.. can watch and help together better with a friend.pic ture tune in
+PIC 5
+```
+
 Ving is a Web and REST code generation tool and services framework. It has a heavy focus on a strong and predictable backend, while having a flexible front end. It's feature's include:
 
  - Automatic code generation for all sub-systems
